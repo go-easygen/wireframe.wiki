@@ -1,3 +1,5 @@
+http://bit.ly/cliUsageStyle
+
 The package `github.com/go-easygen/cli` has four UsageStyles. 
 
 Using the help message of `wireframe` to showcase them all:
