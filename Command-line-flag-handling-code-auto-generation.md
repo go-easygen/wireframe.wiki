@@ -25,9 +25,7 @@ Refer to
 - the [cli based command line flag handling code auto-generation](https://github.com/go-easygen/easygen#cli-based).
 - for the four different `UsageStyles` that can be used to control the `usage()` output, check out the [UsageStyle of package cli](https://github.com/go-easygen/wireframe/wiki/UsageStyle-of-package-cli) wiki.
 
-<a name="cli.auto-gen"/>
-
-### Auto-generated Command line flag handling showcase using wireframe
+### Go Wireframe showcase 
 
 First of all, this is what auto-generated help looks like:
 
@@ -292,3 +290,7 @@ Note the setting is a bit different between `put` and `get` regarding what is ma
 
 Basically, the above functionalities are what we can get _out of the box_ from the above [single source of CLI definition file](#cli.yaml) automatically, without a single line of customization code.
 
+
+<a name="cli.auto-gen"/>
+
+### Auto-generated Command line flag handling showcase using wireframe
