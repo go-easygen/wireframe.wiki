@@ -1,4 +1,4 @@
-## [Providing Options for Go Applications](https://sfxpt.wordpress.com/2015/06/16/providing-options-for-go-applications/)
+## Summary on [Providing Options for Go Applications](https://sfxpt.wordpress.com/2015/06/16/providing-options-for-go-applications/)
 
 Entrées before we get into wireframing:
 
@@ -18,12 +18,6 @@ which, of course, touches upon `viper` and with a working example that works wit
   * [**Easygen for viper and as a universal code/text generator**](http://suntong.github.io/blogs/2016/01/01/easygen---easy-to-use-universal-code/text-generator/#efcg), let `easygen` code your viper command line parameters handling for you.
 
 ## Command line flag handling code auto-generation
-
-Refer to
-
-- [Command line flag handling code auto-generation](https://github.com/go-easygen/easygen#command-line-flag-handling-code-auto-generation), especially,
-- the [cli based command line flag handling code auto-generation](https://github.com/go-easygen/easygen#cli-based).
-- for the four different `UsageStyles` that can be used to control the `usage()` output, check out the [UsageStyle of package cli](https://github.com/go-easygen/wireframe/wiki/UsageStyle-of-package-cli) wiki.
 
 ### Go Wireframe showcase 
 
@@ -293,4 +287,10 @@ Basically, the above functionalities are what we can get _out of the box_ from t
 
 <a name="cli.auto-gen"/>
 
-### Auto-generated Command line flag handling showcase using wireframe
+### Auto-generated Command line flag handling
+
+Refer to
+
+- [Command line flag handling code auto-generation](https://github.com/go-easygen/easygen#command-line-flag-handling-code-auto-generation), especially,
+- the [cli based command line flag handling code auto-generation](https://github.com/go-easygen/easygen#cli-based).
+- for the four different `UsageStyles` that can be used to control the `usage()` output, check out the [UsageStyle of package cli](https://github.com/go-easygen/wireframe/wiki/UsageStyle-of-package-cli) wiki.
