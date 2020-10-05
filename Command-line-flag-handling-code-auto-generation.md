@@ -268,9 +268,9 @@ Note the value of `Host` now is taken from the command line.
 
 So the priority of setting the `Host` value is, from higher priority to lower:
 
-- command line
-- environment variable
-- self-config file
+1. command line
+1. environment variable
+1. self-config file
 
 Three different levels.
 
