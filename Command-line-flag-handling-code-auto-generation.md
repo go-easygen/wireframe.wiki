@@ -19,6 +19,8 @@ which, of course, touches upon `viper` and with a working example that works wit
 
 ## Command line flag handling code auto-generation
 
+<a name="showcase"/>
+
 ### Go Wireframe showcase 
 
 First of all, this is what auto-generated help looks like:
