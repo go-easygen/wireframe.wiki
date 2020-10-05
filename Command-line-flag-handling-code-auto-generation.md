@@ -23,7 +23,7 @@ which, of course, touches upon `viper` and with a working example that works wit
 
 ### Go Wireframe showcase 
 
-First of all, this is what auto-generated help looks like:
+First of all, this is what auto-generated help looks like. The program does nothing but to showcase what the wire framing can do:
 
 ```sh
 $ wireframe
