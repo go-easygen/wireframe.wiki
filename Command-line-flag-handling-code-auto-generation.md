@@ -349,7 +349,7 @@ The project also showcases the CI/CD features like,
 
 - `FFCvt` is like `OpenSesame`, which uses nothing but the standard Go `flag` package for CLI handling. 
 - It uses the same `easygen` template as `OpenSesame`, just 
-- Defining CLI arguments in a massive scale. For any program that has so many CLI arguments, imagine that you need to build the CLI handling manually one by one. 
+- Defining CLI arguments in a [massive scale](https://github.com/suntong/ffcvt#-ffcvt). For any program that has so many CLI arguments, imagine that you need to build the CLI handling manually one by one. 
 
 For further details, refer to [Showcasing the power of easygen with ffcvt](https://sfxpt.wordpress.com/2015/08/02/showcasing-the-power-of-easygen-with-ffcvt/) that auto generate command line parameters handling for [`​ffcvt`](https://github.com/suntong/ffcvt)
 
