@@ -304,7 +304,7 @@ The modification from the `_cli.yaml` file will now manifest in the newly built 
 
 <a name="examples"/>
 
-###  CLI handling auto-generation real life examples
+##  CLI handling auto-generation real life examples
 
 As explained before, the above `wireframe` program does nothing but to showcase what the wire framing can do. 
 
