@@ -256,7 +256,9 @@ Copyright (C) 2018, Myself <me@mine.org>
 
 This shows overriding settings on the command line. 
 
-#### Priorities
+<a name="showcase"/>
+
+#### CLI Parameter priorities
 
 Note the value of `Host` now is taken from the command line. 
 
@@ -288,6 +290,16 @@ Basically, the above functionalities are what we can get _out of the box_ from t
 
 
 <a name="cli.auto-gen"/>
+
+### Command line flag handling auto-generation
+
+With the existing setup, to modify Command line arguments, there are only three steps involved:
+
+1. First edit the `_cli.yaml` cli arguments definition file
+1. Then do `go generate`
+1. Finally do `go build`
+
+The modification from the `_cli.yaml` file will now manifest in the newly built executable.
 
 ### Auto-generated Command line flag handling
 
