@@ -332,6 +332,7 @@ This section will work through every steps how the program is created.
 1. The auto-generated cli wireframe code are not set in stones, they can later be further amended, just like the real-world cases. For e.g.
    * [Update cli definition](https://github.com/suntong/OpenSesame/commit/b5e96447f7d85a5e54763b8c5108eac1f5760836) of `port` value
    * [Update usage doc](https://github.com/suntong/OpenSesame/commit/177e34b3224abf84f1f27397b5d7dcce161d8aac)
+   * [Enable `UsageSummary`](https://github.com/suntong/OpenSesame/commit/fec5406dacce680c8e7e802531d0b4aa13ed486b)
    * etc.
 
 This finished a full `Initialize` -> `Make use` -> `More changes to cli definitions` cycle. 
