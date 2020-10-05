@@ -301,6 +301,59 @@ With the existing setup, to modify Command line arguments, there are only three 
 
 The modification from the `_cli.yaml` file will now manifest in the newly built executable.
 
+
+<a name="examples"/>
+
+###  CLI handling auto-generation real life examples
+
+As explained before, the above `wireframe` program does nothing but to showcase what the wire framing can do. 
+
+Here are CLI handling auto-generation real life examples.
+
+<a name="opensesame"/>
+
+#### Example 1: OpenSesame
+
+`OpenSesame` is for sharing files temporarily. If you have some big files that you don't want to host anywhere else, you can spin up `OpenSesame` to serve those shared files directly from your box using a random path/url, then close it down after the other party have grabbed them. The url is only good for one-time, and will become useless even if it leaked later.
+
+This section will work through every steps how the program is created. 
+
+1. [Initialize an empty project](https://github.com/suntong/OpenSesame/commit/70ef318ab9ad0fdacb131a84b4be7bfecc64d189).  
+   The `_proj.yaml` file will later be used to 
+   * [Create Repository in Github](https://github.com/go-easygen/wireframe#github-create-repo---create-repository-in-github)
+   * [Create Release in Github](https://github.com/go-easygen/wireframe#github-create-release---create-release-in-github)
+   * [Create Binary releases using CI/CD](https://github.com/go-easygen/wireframe#binary-releases)
+1. [Initialize project wireframe](https://github.com/suntong/OpenSesame/commit/71be01c711a6110d5873323c3eb38985ffe9af90) using the standard Go `flag` package, by
+   1. Edit the `_cli.yaml` cli arguments definition file
+   1. Then do `go generate` (enabled [like this](https://github.com/suntong/OpenSesame/commit/af07c1acebf4002f79e57290244d1351685469ab)), or directly invoke the `_cliGen.sh` script
+   1. Finally do `go build`
+1. [Provide the initial OpenSesame functionality](https://github.com/suntong/OpenSesame/commit/45c16f97da8f3aa0614a69261c347c695c13cc1b)
+1. [Update OpenSesame code to make use of the auto-generated cli wireframe](https://github.com/suntong/OpenSesame/commit/4e640c90f756d4f4c1169c9602f37a7846208d42)
+1. The auto-generated cli wireframe code are not set in stones, they can later be further amended, just like the real-world cases. For e.g.
+   * [Update cli definition](https://github.com/suntong/OpenSesame/commit/b5e96447f7d85a5e54763b8c5108eac1f5760836) of `port` value
+   * [Update usage doc](https://github.com/suntong/OpenSesame/commit/177e34b3224abf84f1f27397b5d7dcce161d8aac)
+   * etc.
+
+This finished a full `Initialize` -> `Make use` -> `More changes to cli definitions` cycle. 
+
+The project also showcases the CI/CD features like,
+
+1. [Add github CI/CD](https://github.com/suntong/OpenSesame/commit/219c54ef14229e5f0f0eb048ba6391adedb41d0f)
+1. [Add travis with CI/CD to build into bintray bin & Debian repo](https://github.com/suntong/OpenSesame/commit/878d3724b425960552181e48a9712788b464c4b6)  
+   In case you need further tweaking the `.travis.yml` file, here are more examples:
+   * [Use go1.15 i.e. Go Module to fix travis CI/CD building](https://github.com/suntong/OpenSesame/commit/a1aa3f63431812501bf21d062c0ab88e6676afde)
+   * [Remove `linux/386` arch to avoid gox `int` overflows failure](https://github.com/suntong/OpenSesame/commit/d50bd591475aff26a0ec5985adbc62facfc3511a) 
+   * etc.
+
+#### Example 2: FFCvt
+
+- `FFCvt` is like `OpenSesame`, which uses nothing but the standard Go `flag` package for CLI handling. 
+- It uses the same `easygen` template as `OpenSesame`, just 
+- Defining CLI arguments in a massive scale. For any program that has so many CLI arguments, imagine that you need to build the CLI handling manually one by one. 
+
+For further details, refer to [Showcasing the power of easygen with ffcvt](https://sfxpt.wordpress.com/2015/08/02/showcasing-the-power-of-easygen-with-ffcvt/) that auto generate command line parameters handling for [`​ffcvt`](https://github.com/suntong/ffcvt)
+
+
 ### Auto-generated Command line flag handling
 
 Refer to
