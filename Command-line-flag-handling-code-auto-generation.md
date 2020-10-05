@@ -17,6 +17,8 @@ which, of course, touches upon `viper` and with a working example that works wit
   * [**Showcasing the power of easygen with ffcvt**](https://sfxpt.wordpress.com/2015/08/02/showcasing-the-power-of-easygen-with-ffcvt/) another example of easygen, to auto generate command line parameters handling for [`​ffcvt`](https://github.com/suntong/ffcvt)
   * [**Easygen for viper and as a universal code/text generator**](http://suntong.github.io/blogs/2016/01/01/easygen---easy-to-use-universal-code/text-generator/#efcg), let `easygen` code your viper command line parameters handling for you.
 
+<a name="auto-gen"/>
+
 ## Command line flag handling code auto-generation
 
 <a name="showcase"/>
