@@ -233,6 +233,7 @@ Copyright (C) 2018, Myself <me@mine.org>
 ```
 
 This shows getting everything from the self-config file.
+
 Note the value of `Host`, it is read from the `wireframe_cfg.json` self-config file.
 
 ```sh
@@ -245,7 +246,9 @@ wireframe v 0.1.0. Upload into service
 Copyright (C) 2018, Myself <me@mine.org>
 ```
 
-This shows overriding settings from the self-config file using the environment variables. Note the value of `Host` now is taken from the environment variable, instead from the `wireframe_cfg.json` self-config file.
+This shows overriding settings from the self-config file using the environment variables. 
+
+Note the value of `Host` now is taken from the environment variable, instead from the `wireframe_cfg.json` self-config file.
 
 ```sh
 $ HOST=10.0.0.1 wireframe put -i /tmp/f -H 168.0.0.1
@@ -257,7 +260,13 @@ wireframe v 0.1.0. Upload into service
 Copyright (C) 2018, Myself <me@mine.org>
 ```
 
-This shows overriding settings on the command line. Note the value of `Host` now is taken from the command line. So the priority of setting the `Host` value is, from higher priority to lower:
+This shows overriding settings on the command line. 
+
+#### Priorities
+
+Note the value of `Host` now is taken from the command line. 
+
+So the priority of setting the `Host` value is, from higher priority to lower:
 
 - command line
 - environment variable
