@@ -286,7 +286,9 @@ wireframe v 0.1.0. Get from the service
 Copyright (C) 2018, Myself <me@mine.org>
 ```
 
-This just shows how to make use of the extra arguments passed from the command line. Note the setting is a bit different between `put` and `get` regarding what is mandatory on the command line. I.e., for `get`, there much be some extra command line arguments.
+This just shows how to make use of the extra arguments passed from the command line. 
 
-Basically, the above functionalities are what we can get out of the box from the above [single source of CLI definition file](#cli.yaml) automatically, without a single line of customization code.
+Note the setting is a bit different between `put` and `get` regarding what is mandatory on the command line. I.e., for `get`, there much be some extra command line arguments.
+
+Basically, the above functionalities are what we can get _out of the box_ from the above [single source of CLI definition file](#cli.yaml) automatically, without a single line of customization code.
 
