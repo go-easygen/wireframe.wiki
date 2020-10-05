@@ -25,6 +25,8 @@ Refer to
 - the [cli based command line flag handling code auto-generation](https://github.com/go-easygen/easygen#cli-based).
 - for the four different `UsageStyles` that can be used to control the `usage()` output, check out the [UsageStyle of package cli](https://github.com/go-easygen/wireframe/wiki/UsageStyle-of-package-cli) wiki.
 
+<a name="cli.auto-gen"/>
+
 ### Auto-generated Command line flag handling showcase using wireframe
 
 First of all, this is what auto-generated help looks like:
