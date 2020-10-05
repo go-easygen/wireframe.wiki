@@ -218,7 +218,7 @@ Command:
 
 The above `yaml` definition is _all it takes_ to get a wire-framed Go code to start with. Click and expand to see the details.
 
-We don't need to jump into the generate code itself now, just take a look what we will get out of the box first:
+Before we jump into the generate code itself, just take a look now what we will get out of the box first:
 
 #### wireframe put
 
