@@ -258,7 +258,7 @@ Copyright (C) 2018, Myself <me@mine.org>
 
 This shows overriding settings on the command line. 
 
-<a name="showcase"/>
+<a name="priorities"/>
 
 #### CLI Parameter priorities
 
