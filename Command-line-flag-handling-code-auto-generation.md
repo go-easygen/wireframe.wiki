@@ -264,11 +264,11 @@ This shows overriding settings on the command line.
 
 Note the value of `Host` now is taken from the command line. 
 
-So the priority of setting the `Host` value is, from higher priority to lower:
+So the priority of setting the `Host` value is, from lowest priority to the highest:
 
-1. command line
-1. environment variable
 1. self-config file
+1. environment variable
+1. command line
 
 Three different levels.
 
