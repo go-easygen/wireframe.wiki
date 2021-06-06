@@ -243,7 +243,7 @@ which will produce:
 
 <details>
 <summary>
-Expand to check out execution result
+<ins>Expand to check out execution result</ins>
 </summary>
 
 ```yaml
