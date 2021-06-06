@@ -4,13 +4,13 @@
 
 ```sh
  # Create an organization Github Repository 
-$ easygen -tf github-create-repo.tmpl wireframe_proj.yaml
+$ easygen github-create-repo.tmpl wireframe_proj.yaml
 curl -H "Authorization: token $GITHUB_TOKEN" https://api.github.com/orgs/repos -d '{"name":"wireframe", "description": "wire-frame construction to get the project quickly into shape", "auto_init": true, "license_template": "mit", "gitignore_template": "Go"}'
 
  # Create a normal user Github Repository 
 sed 's/^  Vendor: go-easygen/  User: suntong/' wireframe_proj.yaml > /tmp/wireframe_proj.yaml
 
-$ easygen -tf github-create-repo.tmpl /tmp/wireframe_proj.yaml
+$ easygen github-create-repo.tmpl /tmp/wireframe_proj.yaml
 curl -H "Authorization: token $GITHUB_TOKEN" https://api.github.com/user/repos -d '{"name":"wireframe", "description": "wire-frame construction to get the project quickly into shape", "auto_init": true, "license_template": "mit", "gitignore_template": "Go"}'
 
 ```
@@ -89,7 +89,7 @@ GITHUB_RELEASE_TEXT="Release v$GITHUB_TAG"
 
 git push
 
-$ easygen -tf ../../go-easygen/wireframe/github-create-release.tmpl wireframe_proj.yaml
+$ easygen ../../go-easygen/wireframe/github-create-release.tmpl wireframe_proj.yaml
 curl -H "Authorization: token $GITHUB_TOKEN" https://api.github.com/repos/go-easygen/wireframe/releases -d '{"tag_name":"'$GITHUB_TAG'", "name": "wireframe-'$GITHUB_TAG'", "body": "'"$GITHUB_RELEASE_TEXT"'"}'
 
 ```
@@ -154,7 +154,7 @@ Expand to check out execution result
 For `ffcvt`:
 
 ```
-$ easygen -tf ../../go-easygen/wireframe/github-create-release.tmpl ffcvt_proj.yaml 
+$ easygen ../../go-easygen/wireframe/github-create-release.tmpl ffcvt_proj.yaml 
 curl -H "Authorization: token $GITHUB_TOKEN" https://api.github.com/repos/suntong/ffcvt/releases -d '{"tag_name":"'$GITHUB_TAG'", "name": "ffcvt-'$GITHUB_TAG'", "body": "'"$GITHUB_RELEASE_TEXT"'"}'
 
 GITHUB_TAG=1.3.2
@@ -225,13 +225,13 @@ Expand to check out execution result
 gpkg=$(basename $(pwd))
 
 export BINTRAY_USER=suntong BINTRAY_REPO_BIN=bin
-easygen -tf bintray-bin ${gpkg}_proj | tee bintray-bin.json
+easygen bintray-bin ${gpkg}_proj | tee bintray-bin.json
 
 export BINTRAY_REPO_DEB=deb PKG1ST=`expr $gpkg : '^\(.\)'`
-easygen -tf bintray-pkg ${gpkg}_proj | tee bintray-pkg.json
+easygen bintray-pkg ${gpkg}_proj | tee bintray-pkg.json
 
 export PKG_MAINT="My Name <myid@myorg.com>"
-easygen -tf travis ${gpkg}_proj | tee .travis.yml
+easygen travis ${gpkg}_proj | tee .travis.yml
 ```
 
 Then,
