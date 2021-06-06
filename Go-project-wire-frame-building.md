@@ -33,7 +33,7 @@ curl -H "Content-Type:application/json" https://gitlab.com/api/v3/projects?priva
 
 ## Data type def
 
-Defining Go Data types from a data dictionary is an important step if wire-frame building too. There are many ready build tools available. Choose one that suits you. Or, you can use the simple [JSON to struct](https://github.com/go-jsonfile/jsonfiddle#-jsonfiddle-j2s) from [`jsonfiddle`](https://github.com/go-jsonfile/jsonfiddle):
+Defining Go Data types from a data dictionary is an important step in wire-frame building too. There are many ready build tools available. Choose one that suits you. Or, you can use the simple [JSON to struct](https://github.com/go-jsonfile/jsonfiddle#-jsonfiddle-j2s) from [`jsonfiddle`](https://github.com/go-jsonfile/jsonfiddle):
 
 <details>
 <summary>
@@ -52,7 +52,7 @@ Wireframe:
   Author: Tong Sun <suntong@cpan.org>
   License: MIT
 
-# then generate go code from above data dictionary using jsonfiddle j2s
+# then generate Go code from above data dictionary using jsonfiddle j2s
 $ jsonfiddle j2s -f yaml -i wireframe_full.yaml --name WireframeT | sed '/Wireframe\b/d; s/ `yaml:.*$//' | gofmt | tee WireframeT.go
 package main
 
