@@ -231,31 +231,58 @@ Expand to check out execution result
 
 ## Binary releases
 
-``` sh
-gpkg=$(basename $(pwd))
+Binary releases are done via [GitHub Actions](https://github.com/features/actions) with the help of [goreleaser](https://github.com/goreleaser/goreleaser/). 
+This Go wireframe project make it easier to generate the `.goreleaser.yml` automatically, from the `github-goreleaser.tmpl` file.
 
-export BINTRAY_USER=suntong BINTRAY_REPO_BIN=bin
-easygen bintray-bin ${gpkg}_proj | tee bintray-bin.json
+`easygen ../../go-easygen/wireframe/github-goreleaser.tmpl *_proj.yaml | tee .goreleaser.yml`
 
-export BINTRAY_REPO_DEB=deb PKG1ST=`expr $gpkg : '^\(.\)'`
-easygen bintray-pkg ${gpkg}_proj | tee bintray-pkg.json
+which will produce:
 
-export PKG_MAINT="My Name <myid@myorg.com>"
-easygen travis ${gpkg}_proj | tee .travis.yml
+<details>
+<summary>
+Expand to check out execution result
+</summary>
+
+```yaml
+project_name: wireframe
+
+archives:
+  - format: tar.gz
+    wrap_in_directory: true
+    format_overrides:
+      - goos: windows
+        format: zip
+    # remove README and LICENSE
+    files:
+      - none*
+
+builds:
+  - env: [CGO_ENABLED=0]
+    goos:
+      - linux
+      - windows
+      - darwin
+    goarch:
+      - amd64
+      - arm64
+
+nfpms:
+- maintainer: Tong Sun <suntong@cpan.org>
+  description: wire-frame construction to get the project quickly into shape
+  homepage: https://github.com/go-easygen/wireframe
+  license: MIT
+  formats:
+  - deb
+  - rpm
+  - apk
 ```
 
 Then,
 
-- inspect the generated `bintray-bin.json`, `bintray-pkg.json`, and `.travis.yml`. 
+- inspect the generated file, and. 
 - try to do a `git push` and manually fix any remaining issues. 
 
 The `easygen` is the universal code/text generator, which is [available here](https://github.com/go-easygen/easygen).
 
-The above steps assume that the user and the `BINTRAY_REPO_BIN` and `BINTRAY_REPO_DEB` repos are already exist on [bintray.com](https://bintray.com/). Check out the [Hosting Debian Packages on Bintray](https://blog.bintray.com/2014/12/16/hosting-debian-packages-on-bintray-rocks/) for details, and [Bintray Debian Repository Creation and Upload file using API](https://stackoverflow.com/questions/45516482/bintray-debian-repository-creation-and-upload-file-using-api/45519360#45519360) for the condensed and practical version. All you need to do before doing the above steps are,
-
-- Create an Bintray account (free).
-- Obtain `BINTRAY_API_KEY` from its web site.
-- Create two repos for binary executables (`BINTRAY_REPO_BIN`) and debian packages (`BINTRAY_REPO_DEB`).
-
-That's it. The above steps should take care of the rest.
+That's it. Most of the cookie-cutting should have been taken care of by this Go wireframe project.
 
