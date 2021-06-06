@@ -50,7 +50,7 @@ Defining Go Data types from a data dictionary is an important step in wire-frame
 
 <details>
 <summary>
-Expand to check out -- Example of Data type definition
+<ins>Expand to check out -- Example of Data type definition</ins>
 </summary>
 
 ```sh
@@ -115,7 +115,7 @@ which can yield:
 
 <details>
 <summary>
-Expand to check out execution result
+<ins>Expand to check out execution result</ins>
 </summary>
 
 ```json
@@ -180,7 +180,7 @@ will get:
 
 <details>
 <summary>
-Expand to check out execution result
+<ins>Expand to check out execution result</ins>
 </summary>
 
 ```json
