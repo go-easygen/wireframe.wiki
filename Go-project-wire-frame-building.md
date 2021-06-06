@@ -19,7 +19,10 @@ curl -H "Authorization: token $GITHUB_TOKEN" https://api.github.com/user/repos -
 
 Then copy the generated `curl` command and do it on the command line (in the terminal). 
 
-The GitHub Token is for accessing [GitHub API](https://developer.github.com/v3) to create repository or deploy the artefacts to GitHub etc. You can create one [here](https://github.com/settings/tokens/new).
+Notes,
+
+- The `easygen` is the universal code/text generator, an very important component of this Go wireframe project, and it is [available here](https://github.com/go-easygen/easygen).
+- The GitHub Token is for accessing [GitHub API](https://developer.github.com/v3) to create repository or deploy the artefacts to GitHub etc. You can create one [here](https://github.com/settings/tokens/new).
 
 ## gitlab-repo-create - Create Repository in Gitlab
 
@@ -284,7 +287,5 @@ Then,
 - inspect the generated file, and. 
 - try to do a `git push` and manually fix any remaining issues. 
 
-The `easygen` is the universal code/text generator, which is [available here](https://github.com/go-easygen/easygen).
-
-That's it. Most of the cookie-cutting should have been taken care of by this Go wireframe project.
+That's it. Most of the cookie-cutting chores should have been taken care of by this Go wireframe project.
 
