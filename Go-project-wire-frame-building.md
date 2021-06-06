@@ -2,6 +2,8 @@
 
 ## github-create-repo - Create Repository in Github
 
+To create repository in Github:
+
 ```sh
  # Create an organization Github Repository 
 $ easygen github-create-repo.tmpl wireframe_proj.yaml
@@ -18,6 +20,8 @@ curl -H "Authorization: token $GITHUB_TOKEN" https://api.github.com/user/repos -
 The GitHub Token is for accessing [GitHub API](https://developer.github.com/v3) to create repository or deploy the artefacts to GitHub etc. You can create one [here](https://github.com/settings/tokens/new).
 
 ## gitlab-repo-create - Create Repository in Gitlab
+
+To create repository in Gitlab:
 
 ```sh
 ghrn=wireframe
