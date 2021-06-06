@@ -164,7 +164,7 @@ which can yield:
 ```
 </details>
 
-For `ffcvt`:
+For [`ffcvt`](https://github.com/suntong/ffcvt):
 
 ```
 $ easygen ../../go-easygen/wireframe/github-create-release.tmpl ffcvt_proj.yaml 
@@ -273,6 +273,32 @@ nfpms:
 - maintainer: Tong Sun <suntong@cpan.org>
   description: wire-frame construction to get the project quickly into shape
   homepage: https://github.com/go-easygen/wireframe
+  license: MIT
+  formats:
+  - deb
+  - rpm
+  - apk
+```
+
+</details>
+
+Note, by reading from the `_proj.yaml` file, the output is dynamic, and targets the project being worked on well. 
+For e.g., for [`ffcvt`](https://github.com/suntong/ffcvt), the last part is:
+
+<details>
+<summary>
+<ins>Expand to check out details</ins>
+</summary>
+
+```yaml
+project_name: ffcvt
+
+. . . 
+
+nfpms:
+- maintainer: Tong Sun <suntong@cpan.org>
+  description: ffmpeg convert wrapper tool
+  homepage: https://github.com/suntong/ffcvt
   license: MIT
   formats:
   - deb
