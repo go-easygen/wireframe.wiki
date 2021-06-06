@@ -231,7 +231,7 @@ Expand to check out execution result
 
 ## Binary releases
 
-Binary releases are done via [GitHub Actions](https://github.com/features/actions) with the help of [goreleaser](https://github.com/goreleaser/goreleaser/). 
+Binary releases are done via [GitHub Actions](https://github.com/features/actions) with the help of [goreleaser](https://github.com/goreleaser/goreleaser/).   
 This Go wireframe project make it easier to generate the `.goreleaser.yml` automatically, from the `github-goreleaser.tmpl` file.
 
 `easygen ../../go-easygen/wireframe/github-goreleaser.tmpl *_proj.yaml | tee .goreleaser.yml`
@@ -276,6 +276,8 @@ nfpms:
   - rpm
   - apk
 ```
+
+</details>
 
 Then,
 
