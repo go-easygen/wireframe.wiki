@@ -31,7 +31,7 @@ curl -H "Content-Type:application/json" https://gitlab.com/api/v3/projects?priva
 ```
 
 
-## Data type def
+## Data type definition
 
 Defining Go Data types from a data dictionary is an important step in wire-frame building too. There are many ready build tools available. Choose one that suits you. Or, you can use the simple [JSON to struct](https://github.com/go-jsonfile/jsonfiddle#-jsonfiddle-j2s) from [`jsonfiddle`](https://github.com/go-jsonfile/jsonfiddle):
 
@@ -94,9 +94,16 @@ curl -H "Authorization: token $GITHUB_TOKEN" https://api.github.com/repos/go-eas
 
 ```
 
-The copy and do the `curl` command on the command line. E.g.:
+The copy and do the `curl` command for `wireframe` on the command line. E.g.:
 
-With `curl -H "Authorization: token $GITHUB_TOKEN" https://api.github.com/repos/go-easygen/wireframe/releases -d '{"tag_name":"'$GITHUB_TAG'", "name": "wireframe-'$GITHUB_TAG'", "body": "'"$GITHUB_RELEASE_TEXT"'"}'` for `wireframe`:
+`curl -H "Authorization: token $GITHUB_TOKEN" https://api.github.com/repos/go-easygen/wireframe/releases -d '{"tag_name":"'$GITHUB_TAG'", "name": "wireframe-'$GITHUB_TAG'", "body": "'"$GITHUB_RELEASE_TEXT"'"}'`
+
+which can yield:
+
+<details>
+<summary>
+Expand to check out execution result
+</summary>
 
 ```json
 {
@@ -142,6 +149,7 @@ With `curl -H "Authorization: token $GITHUB_TOKEN" https://api.github.com/repos/
 }
 
 ```
+</details>
 
 For `ffcvt`:
 
