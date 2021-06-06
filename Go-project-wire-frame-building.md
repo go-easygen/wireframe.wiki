@@ -165,6 +165,10 @@ curl -H "Authorization: token $GITHUB_TOKEN" https://api.github.com/repos/sunton
 
 will get:
 
+<details>
+<summary>
+Expand to check out execution result
+</summary>
 ```json
 {
   "url": "https://api.github.com/repos/suntong/ffcvt/releases/14826435",
@@ -209,6 +213,7 @@ will get:
 }
 
 ```
+</details>
 
 
 
