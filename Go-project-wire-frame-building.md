@@ -62,7 +62,7 @@ Wireframe:
   Lang: Go
   User: <empty>
   Vendor: go-easygen
-  Author: Tong Sun <suntong@cpan.org>
+  Author: Tong Sun <suntong at cpan.org>
   License: MIT
 
 # then generate Go code from above data dictionary using jsonfiddle j2s
@@ -270,7 +270,7 @@ builds:
       - arm64
 
 nfpms:
-- maintainer: Tong Sun <suntong@cpan.org>
+- maintainer: Tong Sun <suntong at cpan.org>
   description: wire-frame construction to get the project quickly into shape
   homepage: https://github.com/go-easygen/wireframe
   license: MIT
@@ -296,7 +296,7 @@ project_name: ffcvt
 . . . 
 
 nfpms:
-- maintainer: Tong Sun <suntong@cpan.org>
+- maintainer: Tong Sun <suntong at cpan.org>
   description: ffmpeg convert wrapper tool
   homepage: https://github.com/suntong/ffcvt
   license: MIT
