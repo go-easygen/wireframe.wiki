@@ -17,6 +17,8 @@ curl -H "Authorization: token $GITHUB_TOKEN" https://api.github.com/user/repos -
 
 ```
 
+Then copy the generated `curl` command and do it on the command line (in the terminal). 
+
 The GitHub Token is for accessing [GitHub API](https://developer.github.com/v3) to create repository or deploy the artefacts to GitHub etc. You can create one [here](https://github.com/settings/tokens/new).
 
 ## gitlab-repo-create - Create Repository in Gitlab
@@ -34,6 +36,7 @@ namespace_id=`curl -s --header "PRIVATE-TOKEN: $GITLAB_TOKEN" "https://gitlab.co
 curl -H "Content-Type:application/json" https://gitlab.com/api/v3/projects?private_token=$GITLAB_TOKEN -d "{ \"name\": \"$ghrn\", \"description\": \"$ghrd\", \"namespace_id\": $namespace_id"',"only_allow_merge_if_build_succeeds":true,"only_allow_merge_if_all_discussions_are_resolved":true}'
 ```
 
+Then copy the generated `curl` command and do it on the command line. 
 
 ## Data type definition
 
@@ -98,7 +101,7 @@ curl -H "Authorization: token $GITHUB_TOKEN" https://api.github.com/repos/go-eas
 
 ```
 
-The copy and do the `curl` command for `wireframe` on the command line. E.g.:
+Then copy and do the `curl` command for `wireframe` on the command line. E.g.:
 
 `curl -H "Authorization: token $GITHUB_TOKEN" https://api.github.com/repos/go-easygen/wireframe/releases -d '{"tag_name":"'$GITHUB_TAG'", "name": "wireframe-'$GITHUB_TAG'", "body": "'"$GITHUB_RELEASE_TEXT"'"}'`
 
