@@ -26,17 +26,20 @@ The GitHub Token is for accessing [GitHub API](https://developer.github.com/v3) 
 To create repository in Gitlab:
 
 ```sh
+# set everything
 ghrn=wireframe
 ghrd='wire-frame construction to get the project quickly into shape'
 ghun=go-easygen
 GITLAB_TOKEN=xxxx
 
+# get namespace_id
 namespace_id=`curl -s --header "PRIVATE-TOKEN: $GITLAB_TOKEN" "https://gitlab.com/api/v3/namespaces" | jq --arg name $ghun '.[] | select(.name==$name) | .id'`
 
+# then do it
 curl -H "Content-Type:application/json" https://gitlab.com/api/v3/projects?private_token=$GITLAB_TOKEN -d "{ \"name\": \"$ghrn\", \"description\": \"$ghrd\", \"namespace_id\": $namespace_id"',"only_allow_merge_if_build_succeeds":true,"only_allow_merge_if_all_discussions_are_resolved":true}'
 ```
 
-Then copy the generated `curl` command and do it on the command line. 
+Do the above on the command line (in the terminal). 
 
 ## Data type definition
 
