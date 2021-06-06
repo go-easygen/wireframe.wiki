@@ -311,6 +311,8 @@ nfpms:
 Then,
 
 - inspect the generated file, and. 
+- copy `.github/workflows/go-release-build.yml` from this repo to yours,
+- edit both files to your likes, then
 - try to do a `git push` and manually fix any remaining issues. 
 
 That's it. Most of the cookie-cutting chores should have been taken care of by this Go wireframe project.
